@@ -2,7 +2,7 @@
 
 ![Study Status: Started](https://img.shields.io/badge/Study%20Status-Started-blue.svg)
 
-[Read the study protocol](Documents/Protocol.md) · [View the PDF](Documents/Protocol.pdf) · [R Markdown source](Documents/Protocol.Rmd)
+[Read the study protocol](Protocol.md) · [View the PDF](Protocol.pdf) · [R Markdown source](Protocol.Rmd)
 
 Group 3 · Maternal Health Fellowship
 
@@ -11,7 +11,7 @@ Group 3 · Maternal Health Fellowship
 Among patients attending routine perinatal care, can mental health concerns and other factors documented in clinical notes help predict whether a clinician will refer a patient to mental health services or prescribe mental health medication during the appointment?
 
 > **Draft for team review**  
-> Sections 3 and 11 describe referrals and prescriptions recorded on the visit date. Sections 7–10 use later appointments as a proxy for referral. Section 9.1 allows 90 days of follow-up and includes same-day prescriptions. Which outcomes and time window should the study use? See the [abstract](Documents/Protocol.md#sec-3), [outcome definitions](Documents/Protocol.md#sec-8-5) and [time at risk](Documents/Protocol.md#sec-9-1).
+> Sections 3 and 11 describe referrals and prescriptions recorded on the visit date. Sections 7–10 use later appointments as a proxy for referral. Section 9.1 allows 90 days of follow-up and includes same-day prescriptions. Which outcomes and time window should the study use? See the [abstract](Protocol.md#3-abstract), [outcome definitions](Protocol.md#85-outcomes) and [time at risk](Protocol.md#91-calculation-of-time-at-risk).
 
 ## Study overview
 
@@ -40,12 +40,12 @@ The preliminary ATLAS definitions describe the same-day design. The appointment 
 
 The team will assess how reliably the records distinguish referrals from appointments and prescription orders from dispensing or administration. It will also assess whether orders can be linked to the qualifying visit and whether the available medication history distinguishes new prescriptions from renewals.
 
-The [analysis plan](Documents/Protocol.md#sec-9) describes separate models for the two outcomes. The team will compare predictions based on structured clinical data with predictions that also use information extracted from notes. The [diagnostics](Documents/Protocol.md#sec-10) cover sample size, cohort comparability and systematic error.
+The [analysis plan](Protocol.md#9-data-analysis-plan) describes separate models for the two outcomes. The team will compare predictions based on structured clinical data with predictions that also use information extracted from notes. The [diagnostics](Protocol.md#10-study-diagnostics) cover sample size, cohort comparability and systematic error.
 
 ## Next steps
 
 - Agree on the primary outcome definitions, observation window and eligible visit types.
 - Review the proposed phenotypes against the available data and address gaps in referral capture.
-- Review [amendments and updates](Documents/Protocol.md#sec-4) and the [negative controls appendix](Documents/Protocol.md#sec-15). The team has provided no entries for either section.
+- Review [amendments and updates](Protocol.md#4-amendments-and-updates) and the [negative controls appendix](Protocol.md#15-appendix-negative-controls). The team has provided no entries for either section.
 
 The protocol is under development. No study results are reported.
