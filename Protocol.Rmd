@@ -111,9 +111,9 @@ We will compare how often clinicians document specific concerns across the four 
 
 # 6. Rationale and Background {#sec-6}
 
-Mental health is a significant concern during the perinatal period, but screening or identifying mental health concerns does not necessarily lead to treatment. [[1, 2, 3]](#sec-16) Literature documents gaps between identification, referral, and treatment in perinatal mental health care, making it important to understand how care decisions occur during routine perinatal visits. [[1, 2, 3]](#sec-16)
+Mental health is a significant concern during the perinatal period, but screening or identifying mental health concerns does not necessarily lead to treatment. Literature documents gaps between identification, referral, and treatment in perinatal mental health care, making it important to understand how care decisions occur during routine perinatal visits. [[1–3]](#sec-16)
 
-Clinical notes may contain symptoms and contextual information that are not fully represented in structured data. [[4, 5, 6]](#sec-16) Although research has explored extracting symptoms from clinical notes, whether note-derived information can predict same-visit mental health management decisions in perinatal care is not established. [[4, 6, 7]](#sec-16) This study will explore whether factors extracted from notes using an LLM are associated with or can predict a recorded mental health or psychiatry appointment, used as a proxy for connection to care, or a mental health medication prescription.
+Clinical notes may contain symptoms and contextual information that are not fully represented in structured data. [[4–6]](#sec-16) Although research has explored extracting symptoms from clinical notes, whether note-derived information can predict same-visit mental health management decisions in perinatal care is not established. [[4, 6, 7]](#sec-16) This study will explore whether factors extracted from notes using an LLM are associated with or can predict a recorded mental health or psychiatry appointment, used as a proxy for connection to care, or a mental health medication prescription.
 
 <a name="sec-7"></a>
 
