@@ -43,8 +43,8 @@ Ryan Chou, Gelila Chanie and Amanda Park
 - [12. Protection of Human Subjects](#sec-12)
 - [13. Management and Reporting of Adverse Events and Adverse Reactions](#sec-13)
 - [14. Plans for Disseminating and Communicating Study Results](#sec-14)
-- [15. Appendix: Negative controls](#sec-15)
-- [16. References](#sec-16)
+
+- [15. References](#sec-16)
 
 <a name="sec-2"></a>
 
@@ -275,13 +275,11 @@ Reports will distinguish orders linked to the qualifying encounter from those ma
 
 <a name="sec-15"></a>
 
-## 15. Appendix: Negative controls
 
-*No entries in this draft.*
 
 <a name="sec-16"></a>
 
-## 16. References
+## 15. References
 
 1. Byatt N, Xu W, Levin LL, Moore Simas TA. Perinatal depression care pathway for obstetric settings. Int Rev Psychiatry. 2019;31(3):210-228. [doi:10.1080/09540261.2018.1534725](https://doi.org/10.1080/09540261.2018.1534725)
 
